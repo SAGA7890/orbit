@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "ORBIT",
+    "slug": "orbit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "orbit",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F9FC",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F9FC"
+    },
+    "android": {
+      "package": "com.orbit.lifeadmin",
+      "versionCode": 1,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#EAEAFF"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#F7F9FC"
+        }
+      ],
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#3457D5",
+          "defaultChannel": "orbit-reminders"
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
